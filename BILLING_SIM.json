@@ -1,0 +1,10 @@
+{
+  "project": "collaborative-editor-crdt",
+  "components": {
+    "yjs_ws": {"unit": "free", "price_low": 0.0, "price_high": 0.0},
+    "redis_local": {"unit": "free", "price_low": 0.0, "price_high": 0.0}
+  },
+  "assumptions": {},
+  "estimated_monthly": 0.0,
+  "notes": "100% gratis. Todo corre local con Node.js y Yjs."
+}
